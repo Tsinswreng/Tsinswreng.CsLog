@@ -6,8 +6,8 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Tsinswreng.CsTreeTest" Version="0.1.1-alpha" />
-		<PackageReference Include="Tsinswreng.CsCore" Version="0.0.1-alpha" />
+		<ProjectReference Include="../../../CsTreeTest/proj/Tsinswreng.CsTreeTest/Tsinswreng.CsTreeTest.csproj" />
+		<ProjectReference Include="../../../CsCore/proj/Tsinswreng.CsCore/Tsinswreng.CsCore.csproj" />
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.8" />
 		<PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.1" />
